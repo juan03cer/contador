@@ -1,0 +1,20 @@
+<!-- Navbar -->
+<nav class="bg-white border-b border-gray-200 fixed top-0 inset-x-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+    <div class="flex items-center gap-2">
+      <div class="w-6 h-6 rounded-full bg-blue-600"></div>
+      <span class="font-semibold">Flowbite</span>
+    </div>
+    <ul class="hidden md:flex items-center gap-6 text-sm">
+      <li><a class="hover:text-blue-600" routerLink="/">Home</a></li>
+      <li><a class="hover:text-blue-600" routerLink="/counter">Counter</a></li>
+      <li class="flex items-center gap-1 text-gray-500">Dropdown <span>▾</span></li>
+      <li><a class="hover:text-blue-600" href="#">Services</a></li>
+      <li><a class="hover:text-blue-600" href="#">Pricing</a></li>
+      <li><a class="hover:text-blue-600" href="#">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Page outlet -->
+<router-outlet />
